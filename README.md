@@ -3,10 +3,10 @@
 ```python
 profile = {
     "name"       : "Alaba Oluwadare",
-    "role"       : ["Data Scientist", "Hotel General Manager", "Freelancer"],
-    "location"   : "Lagos, Nigeria 🇳🇬",
+    "role"       : ["Data Scientist", "Freelancer"],
+    "location"   : "Nigeria 🇳🇬",
     "stack"      : ["Python", "NumPy", "Seaborn", "Matplotlib", "Pandas"],
-    "open_to"    : ["Freelance projects", "Collaborations", "Consulting"],
+    "open_to"    : ["Freelance projects", "Collaborations",],
     "learning"   : ["Machine Learning", "Dashboard Design", "Automation"],
 }
 ```
